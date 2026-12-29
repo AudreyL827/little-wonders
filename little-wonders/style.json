@@ -1,0 +1,11 @@
+{
+  "styleVersion": "little-wonders-1.0",
+  "source": "rain-study-v6.1-player.html",
+  "stage": {"width":720,"height":960,"aspectRatio":"3:4","exportScale":2,"fps":60},
+  "palette": {"blueBase":[42,92,226],"grayBase":[91,88,91],"lightBase":[241,245,255],"sparkle":"#f5fbff"},
+  "texture": {"backgroundSeed":19041,"backgroundDensity":0.62,"objectDensity":0.83,"strokeLengthRange":[1.8,7.9],"strokeWidthRange":[0.38,0.83],"defaultFeather":10,"objectFeatherRange":[5,12],"haloFeather":11,"blurMethod":"explicit three-box separable alpha feathering"},
+  "motion": {"typicalDurationSeconds":[7,10],"establishFraction":0.32,"revealFraction":0.36,"runoffFraction":0.56,"settleFraction":0.76,"fadeFraction":0.92,"impactRecoilDamping":9.2,"impactRecoilFrequency":35},
+  "particles": {"defaultStarCount":155,"starSeed":9028,"style":"sparse asynchronous soft glints; broad variety in sizes"},
+  "sound": {"design":"Original, quiet tactile ambience; lower-mid transient, short bell/glass shimmer, continuous tail and single delicate closing twinkle. No borrowed reference audio in new episodes."},
+  "export": {"resolution":[1440,1920],"fps":60,"codec":"H.264","pixelFormat":"yuv420p","crf":12,"tune":"grain","qualityCheck":"Decode at impact and settled frames and compare to browser preview"}
+}

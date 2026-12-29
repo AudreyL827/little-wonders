@@ -1,0 +1,1 @@
+{"name":"little-wonders","version":"1.0.0","private":true,"description":"An original collection of directional-fibre creative coding miniatures","scripts":{"check":"node tools/check.cjs","render":"node --expose-gc tools/render.cjs","previews":"node tools/previews.cjs"},"dependencies":{"@napi-rs/canvas":"0.1.100"}}
