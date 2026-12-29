@@ -8,7 +8,7 @@ Open `index.html` in a browser (no build or internet access needed). Each episod
 
 | Folder | Episode | Focus |
 |---|---|---|
-| 01-rain-study | Rain Study | rain, collisions, material |
+| 01-rain-brush | Rain Brush | rain, collisions, material |
 | 02-make-a-wish | Make a Wish | wind, seeded particle systems |
 | 03-cup-of-moonlight | A Cup of Moonlight | steam, shape crossfade |
 | 04-paper-boat | A Paper Boat's Journey | water, reflection, ripples |
